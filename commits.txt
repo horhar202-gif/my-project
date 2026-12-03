@@ -1,0 +1,10 @@
+f410434 Revert "Add paragraph to index.html"
+48eeeaf Add paragraph to index.html
+11143d0 Resolve merge conflict
+87cc322 Update heading text on main
+cc4e45f Change heading text
+a977e6a Merge pull request #1 from horhar202-gif/feature-style
+d1b48fe Add Test File 2 Harbuz
+e8ac4b2 Add test file Harbuz
+60883db Add blue CSS style to heading
+7be2f2e Add initial HTML file
